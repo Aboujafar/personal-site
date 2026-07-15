@@ -1,0 +1,263 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth; 
+}
+
+body {
+    background-color: #f4f6f9;
+    padding: 60px 40px; 
+}
+
+.profile-page-wrapper {
+    width: 100%;
+    max-width: 1000px; 
+    margin: 0 auto;
+}
+
+.profile-card {
+    background-color: white;
+    border: 1px solid #e1e4e8;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.profile-nav {
+    background-color: #1a446c;
+    color: white;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.profile-nav .brand {
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+.profile-nav .links a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-size: 17px;
+    margin-left: 16px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.profile-nav .links a:hover {
+    color: #007bff; 
+}
+
+.profile-main-body {
+    display: flex;
+    padding: 30px 24px;
+    gap: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.profile-left-panel {
+    width: 38%;
+    text-align: center;
+    border-right: 1px solid #eaeaea;
+    padding-right: 20px;
+}
+
+.profile-avatar-box {
+    width: 110px;
+    height: 110px;
+    background-color: #e1e4e8;
+    border-radius: 50%;
+    margin: 0 auto 15px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    border: 2px solid #1a446c;
+}
+
+.profile-avatar-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-avatar-box .fallback-icon {
+    font-size: 50px;
+    color: #a1a8b3;
+    position: absolute;
+    z-index: 1;
+}
+
+.profile-left-panel h3 {
+    font-size: 19px;
+    color: #111;
+    font-weight: 700;
+}
+
+.profile-left-panel .job-title {
+    font-size: 13px;
+    color: #007bff;
+    margin: 4px 0 15px 0;
+    font-weight: 600;
+}
+
+.social-button-row {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-button-row a {
+    text-decoration: none;
+}
+
+.social-button-row i {
+    font-size: 18px;
+    color: #495057;
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+
+.social-button-row i.fa-facebook:hover { color: #1877f2; transform: scale(1.15); }
+.social-button-row i.fa-instagram:hover { color: #e1306c; transform: scale(1.15); }
+.social-button-row i.fa-whatsapp:hover { color: #25d366; transform: scale(1.15); }
+.social-button-row i.fa-github:hover { color: #24292e; transform: scale(1.15); }
+
+
+.profile-right-panel {
+    width: 62%;
+}
+
+.profile-right-panel h4 {
+    font-size: 15px;
+    color: #1a446c;
+    margin-bottom: 8px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.profile-right-panel p {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.profile-right-panel ul {
+    padding-left: 18px;
+}
+
+.profile-right-panel li {
+    font-size: 15px;
+    color: #444;
+    margin-bottom: 6px;
+    line-height: 1.6;
+}
+
+
+.profile-gallery-section {
+    padding: 30px 24px;
+    border-bottom: 1px solid #eee;
+}
+
+.profile-gallery-section h4, .profile-contact-section h4 {
+    font-size: 15px;
+    color: #1a446c;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.gallery-mini-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.gallery-img-box {
+    height: 150px;
+    background-color: #e9ecef;
+    border: 1px dashed #ced4da;
+    border-radius: 6px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.img-placeholder-text {
+    font-size: 12px;
+    color: #6c757d;
+    z-index: 0;
+}
+
+
+.profile-contact-section {
+    padding: 30px 24px;
+}
+
+.mini-contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.mini-contact-form input, .mini-contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.mini-contact-form textarea {
+    height: 90px;
+    resize: none;
+}
+
+.form-submit-btn {
+    background-color: #1a446c;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background-color 0.2s ease;
+    align-self: flex-start;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.form-submit-btn:hover {
+    background-color: #0b2545;
+}
+
+
+.profile-footer-bar {
+    background-color: #0b2545;
+    color: rgba(255, 255, 255, 0.75);
+    text-align: center;
+    padding: 14px;
+    font-size: 12px;
+}
